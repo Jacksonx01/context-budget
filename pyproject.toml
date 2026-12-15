@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "context-budget"
+version = "0.1.0"
+description = "Estimate how much context window your agent instruction files (AGENTS.md, CLAUDE.md, SKILL.md) consume; find largest sections and duplicated paragraphs. / 估算 AGENTS.md、CLAUDE.md、SKILL.md 等 Agent 指令文件占用多少上下文，找出最大章节与重复段落。"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Jackson Ma" }]
+keywords = ["agents", "context-window", "tokens", "agents-md", "claude-md", "skills", "llm"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Software Development :: Documentation",
+]
+dependencies = []
+
+[project.scripts]
+context-budget = "context_budget.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/Jacksonx01/context-budget"
+Issues = "https://github.com/Jacksonx01/context-budget/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
